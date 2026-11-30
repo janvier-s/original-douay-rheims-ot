@@ -1,8 +1,10 @@
 # The Douay Old Testament (1609–1610) — TEI XML Edition
 
-A TEI P5 XML edition of the **1609–1610 Douay Old Testament** ("The Holie Bible Faithfvlly Translated into English, Ovt of the Avthentical Latin"). It was translated by Gregory Martin and the scholars of the English College of Douai, annotated and edited by Thomas Worthington, and printed by Laurence Kellam in two tomes (1609 and 1610).
+An open TEI P5 XML edition of the **1609–1610 Douay Old Testament** (*The Holie Bible Faithfvlly Translated into English, Ovt of the Avthentical Latin…*, Douai: Laurence Kellam, 1609 and 1610; STC 2207, ESTC S101944, Herbert 300). It was translated by Gregory Martin and the scholars of the English College of Douai, annotated and edited by Thomas Worthington, and printed in two tomes.
 
-The text is the [EEBO-TCP](https://textcreationpartnership.org/) Phase I transcription `A11777` (STC 2207, ESTC S101944, Herbert 300). It is currently the unmodified EEBO-TCP text. The plan is to audit it against the print, fill gaps, restore Greek and Hebrew, and keep it aligned with English Wikisource, following the same method as the [New Testament edition](https://github.com/janvier-s/original-douay-rheims-nt).
+This edition starts from the [EEBO-TCP](https://textcreationpartnership.org/) Phase I transcription (`A11777`). It restores what the original keying left out or misread by checking the text against facsimiles of the print, tome by tome, in the same way as the [New Testament edition](https://github.com/janvier-s/original-douay-rheims-nt). The aim is a faithful diplomatic transcription that keeps the 1609–1610 spelling, long s (`ſ`), `vv`, macrons, marginal notes, annotations and the print's own misprints.
+
+**Status:** Tome 1 (1609, Genesis to Job) is being completed; Tome 2 (1610) is still the EEBO-TCP text.
 
 ## Contents
 
@@ -13,10 +15,37 @@ The text is the [EEBO-TCP](https://textcreationpartnership.org/) Phase I transcr
 
 ## The two tomes
 
-| Tome | Contents | Scans / Wikisource |
-| :--- | :--- | :--- |
-| **1 (1609)** | Preliminaries, Genesis to Job (pp. 1–1115), closing address and errata | [1609 Doway Old Testament](https://en.wikisource.org/wiki/Index:1609_Doway_Old_Testament.pdf) |
-| **2 (1610)** | Psalms to 2 Machabees (pp. 3–1004), apocryphal appendix (Prayer of Manasses, 3 and 4 Esdras, 3 Machabees), censura, errata | [1610 Douai Old Testament](https://en.wikisource.org/wiki/Index:1610_Douai_Old_Testament.pdf) |
+| Tome | Contents | Scans / Wikisource | Progress |
+| :--- | :--- | :--- | :--- |
+| **1 (1609)** | Preliminaries, Genesis to Job (pp. 1–1115), closing address to the reader | [1609 Doway Old Testament](https://en.wikisource.org/wiki/Index:1609_Doway_Old_Testament.pdf) | Genesis–Tobias: every gap restored. Judith, Esther, Job: in progress. All 1,135 Wikisource pages live. |
+| **2 (1610)** | Psalms to 2 Machabees (pp. 3–1004), apocryphal appendix (Prayer of Manasses, 3 and 4 Esdras), censura, tables, errata | [1610 Douai Old Testament](https://en.wikisource.org/wiki/Index:1610_Douai_Old_Testament.pdf) | Not started. |
+
+## What's Improved Over the Original EEBO-TCP Release
+
+The EEBO-TCP file has **4,180 `<gap>` placeholders** (illegible words, letters, citations and whole margin notes) and hundreds of typist errors. Tome 1 is checked against the 1609 print and the gaps are filled from it:
+
+| Metric | Original EEBO-TCP | This Edition |
+| :--- | ---: | ---: |
+| `<gap>` placeholders, whole file | 4,180 | **2,255** |
+| `<gap>` placeholders, Tome 1 | 2,286 | **361** *(Genesis–Tobias: 0 open; Judith 89, Esther 54, Job 215)* |
+
+The 3 gap elements left in Genesis–Tobias are not lost text: 2 mark EEBO's microfilm duplicate of pp. 920–921, and 1 is a mark overprinted in the copy (p. 990).
+
+### Highlights
+- **Genesis to Tobias complete**: every illegible word, citation and margin note in pp. 1–1010 has been read from the 1609 print, with Transkribus and Apple Vision OCR as voters and scan crops as the deciding evidence.
+- **Typist errors fixed**: hundreds of EEBO-TCP misreads, dropped words, missing verse daggers (`†`) and chapter numbering slips are corrected to the print, without modernising genuine 1609 spellings. Misprints the print really has (*couſulted*, *Danid*, *Alrar* …) are kept.
+- **Greek kept as text**: the Greek words in the margin notes are filled in.
+
+## Encoding at a Glance
+
+- **Standard:** TEI P5, strict Unicode NFC, well-formed XML.
+- **1609 typography:** Preserves long s (`ſ`), `vv`, `u`/`v` and `i`/`j` as printed, ligatures (`æ`, `œ`), macron suspensions (`<g ref="char:cmbAbbrStroke">̄</g>`, never precomposed) and line-end hyphens (`<g ref="char:EOLhyphen"/>`).
+- **Structure:** marginalia use `<note place="margin">`, drop initials use `<seg rend="decorInit">`, page breaks use `<pb n="…" facs="tcp:2087:…"/>` with the print's page numbers.
+
+## Sources
+
+1. Facsimiles of the 1609 first edition ([Commons scan](https://commons.wikimedia.org/wiki/File:1609_Doway_Old_Testament.pdf); EEBO image set 2087, Huntington Library copy).
+2. [English Wikisource transcription](https://en.wikisource.org/wiki/Index:1609_Doway_Old_Testament.pdf) of Tome 1 (all 1,135 pages live and kept in sync with this repository).
 
 ## Related projects
 
@@ -31,4 +60,4 @@ python3 -c "import xml.etree.ElementTree as ET; ET.parse('A11777.xml'); print('V
 
 ## License
 
-The EEBO-TCP Phase I text is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+The EEBO-TCP Phase I text is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). All corrections and enhancements in this repository are likewise dedicated to the public domain under CC0 1.0.
