@@ -4,7 +4,7 @@ An open TEI P5 XML edition of the **1609–1610 Douay Old Testament** (*The Holi
 
 This edition starts from the [EEBO-TCP](https://textcreationpartnership.org/) Phase I transcription (`A11777`). It restores what the original keying left out or misread by checking the text against facsimiles of the print, tome by tome, in the same way as the [New Testament edition](https://github.com/janvier-s/original-douay-rheims-nt). The aim is a faithful diplomatic transcription that keeps the 1609–1610 spelling, long s (`ſ`), `vv`, macrons, marginal notes, annotations and the print's own misprints.
 
-**Status:** Tome 1 (1609, Genesis to Job) is being completed; Tome 2 (1610) is still the EEBO-TCP text.
+**Status:** Tome 1 (1609, Genesis to Job) has every gap restored except 6 that are explained; Tome 2 (1610) is still the EEBO-TCP text.
 
 ## Contents
 
@@ -17,7 +17,7 @@ This edition starts from the [EEBO-TCP](https://textcreationpartnership.org/) Ph
 
 | Tome | Contents | Scans / Wikisource | Progress |
 | :--- | :--- | :--- | :--- |
-| **1 (1609)** | Preliminaries, Genesis to Job (pp. 1–1115), closing address to the reader | [1609 Doway Old Testament](https://en.wikisource.org/wiki/Index:1609_Doway_Old_Testament.pdf) | Genesis–Tobias: every gap restored. Judith, Esther, Job: in progress. All 1,135 Wikisource pages live. |
+| **1 (1609)** | Preliminaries, Genesis to Job (pp. 1–1115), closing address to the reader | [1609 Doway Old Testament](https://en.wikisource.org/wiki/Index:1609_Doway_Old_Testament.pdf) | Every gap restored or explained (6 left on purpose). All 1,135 Wikisource pages live. |
 | **2 (1610)** | Psalms to 2 Machabees (pp. 3–1004), apocryphal appendix (Prayer of Manasses, 3 and 4 Esdras), censura, tables, errata | [1610 Douai Old Testament](https://en.wikisource.org/wiki/Index:1610_Douai_Old_Testament.pdf) | Not started. |
 
 ## What's Improved Over the Original EEBO-TCP Release
@@ -26,13 +26,13 @@ The EEBO-TCP file has **4,180 `<gap>` placeholders** (illegible words, letters, 
 
 | Metric | Original EEBO-TCP | This Edition |
 | :--- | ---: | ---: |
-| `<gap>` placeholders, whole file | 4,180 | **2,255** |
-| `<gap>` placeholders, Tome 1 | 2,286 | **361** *(Genesis–Tobias: 0 open; Judith 89, Esther 54, Job 215)* |
+| `<gap>` placeholders, whole file | 4,180 | **1,900** |
+| `<gap>` placeholders, Tome 1 | 2,286 | **6** *(all explained)* |
 
-The 3 gap elements left in Genesis–Tobias are not lost text: 2 mark EEBO's microfilm duplicate of pp. 920–921, and 1 is a mark overprinted in the copy (p. 990).
+The 6 gap elements left in Tome 1 are explained: 2 mark EEBO's microfilm duplicate of pp. 920–921; 1 is a digit overprinted in the copy (p. 990); in Job, p. 1061 has a margin note with nothing printed beside it, and p. 1063 has two blotted marks (“y:ô”, “Moral. c. 2. & rep?”).
 
 ### Highlights
-- **Genesis to Tobias complete**: every illegible word, citation and margin note in pp. 1–1010 has been read from the 1609 print, with Transkribus and Apple Vision OCR as voters and scan crops as the deciding evidence.
+- **Tome 1 complete**: every illegible word, citation and margin note in pp. 1–1115 has been read from the 1609 print, with Transkribus and Apple Vision OCR as voters and scan crops as the deciding evidence.
 - **Typist errors fixed**: hundreds of EEBO-TCP misreads, dropped words, missing verse daggers (`†`) and chapter numbering slips are corrected to the print, without modernising genuine 1609 spellings. Misprints the print really has (*couſulted*, *Danid*, *Alrar* …) are kept.
 - **Greek kept as text**: the Greek words in the margin notes are filled in.
 
