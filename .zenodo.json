@@ -7,14 +7,11 @@
   "language": "eng",
   "creators": [
     {
-      "name": "Text Creation Partnership"
-    }
-  ],
-  "contributors": [
-    {
       "name": "Sabatès, Janvier",
-      "orcid": "0009-0009-2108-8789",
-      "type": "Editor"
+      "orcid": "0009-0009-2108-8789"
+    },
+    {
+      "name": "Text Creation Partnership"
     }
   ],
   "keywords": [
