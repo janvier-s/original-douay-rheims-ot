@@ -41,6 +41,12 @@
       "resource_type": "dataset"
     },
     {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.25654982",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
       "scheme": "url",
       "identifier": "https://github.com/janvier-s/original-douay-rheims-nt",
       "relation": "references",

@@ -1,5 +1,7 @@
 # The Douay Old Testament (1609–1610): TEI XML Edition
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25654978.svg)](https://doi.org/10.5281/zenodo.25654978)
+
 An open TEI P5 XML edition of the **1609–1610 Douay Old Testament** (*The Holie Bible Faithfvlly Translated into English, Ovt of the Avthentical Latin…*, Douai: Laurence Kellam, 1609 and 1610; STC 2207, ESTC S101944, Herbert 300). It was translated by Gregory Martin and the scholars of the English College of Douai, annotated and edited by Thomas Worthington, and printed in two tomes.
 
 This edition starts from the [EEBO-TCP](https://textcreationpartnership.org/) Phase I transcription (`A11777`). It restores what the original keying left out or misread by checking the text against facsimiles of the print, tome by tome, in the same way as the [New Testament edition](https://github.com/janvier-s/original-douay-rheims-nt). The aim is a faithful diplomatic transcription that keeps the 1609–1610 spelling, long s (`ſ`), `vv`, macrons, marginal notes, annotations and the print's own misprints.
