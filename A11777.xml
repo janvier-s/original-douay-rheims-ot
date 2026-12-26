@@ -4,13 +4,21 @@
          <titleStmt>
             <title>The holie Bible faithfully translated into English, out of the authentical Latin. Diligently conferred with the Hebrew, Greeke, and other editions in diuers languages. With arguments of the bookes, and chapters: annotations. tables: and other helpes ... By the English College of Doway</title>
             <title>Bible. O.T. English. Douai.</title>
+            <respStmt>
+               <resp>Original EEBO-TCP Phase I keying and TEI P5 conversion</resp>
+               <name>Text Creation Partnership</name>
+            </respStmt>
+            <respStmt>
+               <resp>Print-verified gap restoration, proofreading, and editorial revision (2026)</resp>
+               <name ref="https://orcid.org/0009-0009-2108-8789">Janvier Sabatès</name>
+            </respStmt>
          </titleStmt>
          <editionStmt>
             <edition>
                <date>1609-1610</date>
             </edition>
          </editionStmt>
-         <extent>Approx. 7533 KB of XML-encoded text transcribed from 1140 1-bit group-IV TIFF page images.</extent>
+         <extent>Approx. 9771 KB of XML-encoded text (2,280 page breaks across Tome 1 [1609] and Tome 2 [1610]), derived from EEBO-TCP Phase 1 transcription A11777.</extent>
          <publicationStmt>
             <publisher>Text Creation Partnership,</publisher>
             <pubPlace>Ann Arbor, MI ; Oxford (UK) :</pubPlace>
@@ -79,6 +87,7 @@
             <p>The texts were encoded and linked to page images in accordance with level 4 of the TEI in Libraries guidelines.</p>
             <p>Copies of the texts have been issued variously as SGML (TCP schema; ASCII text with mnemonic sdata character entities); displayable XML (TCP schema; characters represented either as UTF-8 Unicode or text strings within braces); or lossless XML (TEI P5, characters represented either as UTF-8 Unicode or TEI g elements).</p>
             <p>Keying and markup guidelines are available at the <ref target="http://www.textcreationpartnership.org/docs/.">Text Creation Partnership web site</ref>.</p>
+            <p>Editorial note on the 2026 print-verified edition: Starting from the CC0 EEBO-TCP Phase 1 transcription (A11777), both Tome 1 (1609) and Tome 2 (1610) were verified against facsimiles of the 1609-1610 prints using OCR-assisted audits (Transkribus, Kraken, Apple Vision) with page-scan crops as deciding evidence. Unresolved &lt;gap&gt; elements were reduced from 4,180 to 15 documented cases (10 EEBO microfilm duplicate exposures, 2 scan-edge crops, 2 blurred/overprinted readings, and 1 margin note absent from consulted copies), and hundreds of EEBO-TCP keying errors were corrected while preserving original 1609-1610 orthography, long s, macrons, and genuine print misprints in strict Unicode NFC. Kept in sync with the English Wikisource transcriptions.</p>
          </editorialDecl>
          <listPrefixDef>
             <prefixDef ident="tcp"
@@ -91,25 +100,29 @@
       </encodingDesc>
       <profileDesc>
          <langUsage>
-            <language ident="eng">eng</language>
+            <language ident="eng">English</language>
+            <language ident="lat">Latin</language>
+            <language ident="grc">Ancient Greek</language>
          </langUsage>
       </profileDesc>
       <revisionDesc>
+         <change when="2026-12-26">
+            <label>Janvier</label>Completed print-verified gap restoration and audit across Tome 1 (1609) and Tome 2 (1610), reducing unresolved &lt;gap&gt; elements from 4,180 to 15 documented cases, correcting scan-verified EEBO-TCP keying errors, normalizing to strict Unicode NFC, syncing with English Wikisource, and updating teiHeader metadata for archival release.</change>
          <change>
-            <date>2005-12</date>
-            <label>TCP</label>Assigned for keying and markup</change>
-         <change>
-            <date>2006-03</date>
-            <label>Apex CoVantage</label>Keyed and coded from ProQuest page images</change>
-         <change>
-            <date>2006-05</date>
-            <label>Mona Logarbo</label>Sampled and proofread</change>
+            <date>2006-09</date>
+            <label>pfs</label>Batch review (QC) and XML conversion</change>
          <change>
             <date>2006-05</date>
             <label>Mona Logarbo</label>Text and markup reviewed and edited</change>
          <change>
-            <date>2006-09</date>
-            <label>pfs</label>Batch review (QC) and XML conversion</change>
+            <date>2006-05</date>
+            <label>Mona Logarbo</label>Sampled and proofread</change>
+         <change>
+            <date>2006-03</date>
+            <label>Apex CoVantage</label>Keyed and coded from ProQuest page images</change>
+         <change>
+            <date>2005-12</date>
+            <label>TCP</label>Assigned for keying and markup</change>
       </revisionDesc>
    </teiHeader>
    <text>

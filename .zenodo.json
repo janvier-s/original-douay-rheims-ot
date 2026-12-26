@@ -1,0 +1,68 @@
+{
+  "title": "The Douay Old Testament (1609-1610): Print-Verified TEI P5 XML Edition (A11777)",
+  "upload_type": "dataset",
+  "description": "<p>A print-verified, open TEI P5 XML diplomatic edition of the <strong>1609-1610 Douay Old Testament</strong> (<em>The Holie Bible Faithfvlly Translated into English, Ovt of the Avthentical Latin...</em>, Douai: Laurence Kellam, Tome 1 [1609] and Tome 2 [1610]; STC 2207, ESTC S101944, Herbert 300), translated by Gregory Martin and the scholars of the English College of Douai and annotated by Thomas Worthington.</p><p>Derived from the EEBO-TCP Phase I transcription (<code>A11777</code>), this edition verifies both tomes against high-resolution facsimiles of the 1609-1610 prints, reducing unresolved <code>&lt;gap&gt;</code> placeholders from 4,180 to 15 (all 15 documented: EEBO microfilm duplicates, scan-edge crops, blur, or absent witness margin note) and correcting hundreds of keying errors while preserving original 1609-1610 orthography (long s, <code>vv</code>, <code>u</code>/<code>v</code>, macrons, marginalia, annotations, and original print misprints) in strict Unicode NFC.</p>",
+  "access_right": "open",
+  "license": "cc0-1.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Text Creation Partnership"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Sabatès, Janvier",
+      "orcid": "0009-0009-2108-8789",
+      "type": "Editor"
+    }
+  ],
+  "keywords": [
+    "TEI P5",
+    "Douay-Rheims Bible",
+    "Douay Old Testament",
+    "1609",
+    "1610",
+    "EEBO-TCP",
+    "A11777",
+    "STC 2207",
+    "Early Modern English",
+    "diplomatic transcription",
+    "digital scholarly edition",
+    "biblical studies",
+    "corpus linguistics"
+  ],
+  "notes": "Historical print witness: Douai, Laurence Kellam, 1609 (Tome 1) and 1610 (Tome 2); STC 2207, ESTC S101944, Herbert 300. Base transcription: EEBO-TCP Phase I, A11777 (EEBO image set 2087, Huntington Library copy), dedicated to the public domain under CC0 1.0.",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/textcreationpartnership/A11777",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/janvier-s/original-douay-rheims-nt",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/janvier-s/original-douay-rheims",
+      "relation": "isSourceOf",
+      "resource_type": "dataset"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://en.wikisource.org/wiki/Index:1609_Doway_Old_Testament.pdf",
+      "relation": "references",
+      "resource_type": "other"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://en.wikisource.org/wiki/Index:1610_Douai_Old_Testament.pdf",
+      "relation": "references",
+      "resource_type": "other"
+    }
+  ]
+}
