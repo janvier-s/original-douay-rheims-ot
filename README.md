@@ -14,6 +14,7 @@ This edition starts from the [EEBO-TCP](https://textcreationpartnership.org/) Ph
 | :--- | :--- |
 | [`A11777.xml`](A11777.xml) | The edition (TEI P5, both tomes). |
 | [`RULES.md`](RULES.md) | Editorial and transcription conventions. Read before editing. |
+| [`A11777-preview.pdf`](A11777-preview.pdf) | One-page preview of the text and its XML. After a release, `ZENODO_TOKEN=... python3 preview/attach_to_zenodo.py` rebuilds it (needs [Typst](https://typst.app)) and adds it to the new Zenodo version. |
 
 ## The two tomes
 

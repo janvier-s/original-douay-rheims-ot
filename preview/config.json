@@ -1,0 +1,41 @@
+{
+  "file": "A11777.xml",
+  "zenodo_concept_id": "25654978",
+  "title": "The Douay Old Testament (1609-1610)",
+  "subtitle": "Preview of the TEI XML edition, in original spelling",
+  "intro": "This edition encodes the whole printed Old Testament, both tomes, as one TEI P5 XML file: scripture, margin notes, annotations, and front and back matter, spelled as in the print. Below is a short sample of the text and of the XML behind it.",
+  "verse_mark": "†",
+  "indent": 27,
+  "verses": {
+    "heading": "Genesis 1:1-6",
+    "anchor": "<p>IN THE beginning GOD created",
+    "count": 6,
+    "xml_end": "And light was made."
+  },
+  "annotation": {
+    "heading": "From the annotations on Genesis 1",
+    "anchor": "<hi>In the beginning.</hi>] Holie Moyſes telleth"
+  },
+  "markup": [
+    [
+      "<note place=\"margin\">",
+      "note printed in the margin"
+    ],
+    [
+      "<g ref=\"char:EOLhyphen\"/>",
+      "word broken at a line end in the print; joined in the reading text above"
+    ],
+    [
+      "<g ref=\"char:cmbAbbrStroke\">",
+      "macron marking an abbreviation, as printed"
+    ],
+    [
+      "<pb n=\"...\" facs=\"...\"/>",
+      "page break, with the printed page number and the scan"
+    ],
+    [
+      "<milestone n=\"...\"/>",
+      "verse number, placed where the print sets it in the margin; † marks where the verse starts"
+    ]
+  ]
+}
