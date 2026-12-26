@@ -4,6 +4,7 @@
 Run after a GitHub release has appeared on Zenodo (needs typst):
     ZENODO_TOKEN=... python3 preview/attach_to_zenodo.py
 Token scopes: deposit:write and deposit:actions.
+If Zenodo times out (504), run it again: a partial upload is replaced.
 Zenodo allows file changes for 30 days after a version is published.
 """
 import json
@@ -59,6 +60,8 @@ def publish(draft, **metadata):
     record = call("GET", draft)
     body = {key: record[key] for key in ("access", "metadata", "custom_fields") if key in record}
     body["metadata"].update({"publisher": "Zenodo", **metadata})
+    # Zenodo returns licenses with display fields that it does not accept back.
+    body["metadata"]["rights"] = [{"id": r["id"]} if "id" in r else r for r in record["metadata"].get("rights", [])]
     body["files"] = {"enabled": True, "default_preview": PDF}
     result = call("PUT", draft, body)
     if result.get("errors"):
