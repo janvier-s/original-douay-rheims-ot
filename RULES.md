@@ -1,4 +1,4 @@
-# 1609–1610 Douay Old Testament — Editorial Rules & Transcription Conventions
+# 1609–1610 Douay Old Testament: Editorial Rules & Transcription Conventions
 
 This document records the authoritative editorial rules, typesetting conventions, and technical requirements established for transcribing, proofreading, and publishing the **1609–1610 Douay Old Testament** (*The Holie Bible Faithfvlly Translated into English*, Douai: Laurence Kellam, 1609 [Tome 1] and 1610 [Tome 2]) on English Wikisource:
 - [Index:1609_Doway_Old_Testament.pdf](https://en.wikisource.org/wiki/Index:1609_Doway_Old_Testament.pdf) (Volume 1: Genesis to Job)

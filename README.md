@@ -1,4 +1,4 @@
-# The Douay Old Testament (1609–1610) — TEI XML Edition
+# The Douay Old Testament (1609–1610): TEI XML Edition
 
 An open TEI P5 XML edition of the **1609–1610 Douay Old Testament** (*The Holie Bible Faithfvlly Translated into English, Ovt of the Avthentical Latin…*, Douai: Laurence Kellam, 1609 and 1610; STC 2207, ESTC S101944, Herbert 300). It was translated by Gregory Martin and the scholars of the English College of Douai, annotated and edited by Thomas Worthington, and printed in two tomes.
 
