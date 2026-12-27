@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild the preview PDF and attach it to the latest Zenodo version.
+"""Rebuild the preview PDF and attach the XML and preview to the latest Zenodo version.
 
 Run after a GitHub release has appeared on Zenodo (needs typst):
     ZENODO_TOKEN=... python3 preview/attach_to_zenodo.py
@@ -18,7 +18,8 @@ API = "https://zenodo.org/api/records"
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "preview/config.json").read_text(encoding="utf-8"))
 CONCEPT_ID = CONFIG["zenodo_concept_id"]
-PDF = Path(CONFIG["file"]).stem + "-preview.pdf"
+XML = CONFIG["file"]
+PDF = Path(XML).stem + "-preview.pdf"
 
 
 def call(method, url, body=None, content_type="application/json"):
@@ -48,12 +49,14 @@ def open_draft():
     return record_id, draft
 
 
-def attach(draft):
-    if any(f["key"] == PDF for f in call("GET", f"{draft}/files")["entries"]):
-        call("DELETE", f"{draft}/files/{PDF}")
-    call("POST", f"{draft}/files", [{"key": PDF}])
-    call("PUT", f"{draft}/files/{PDF}/content", (ROOT / PDF).read_bytes(), "application/octet-stream")
-    call("POST", f"{draft}/files/{PDF}/commit")
+def attach(draft, *filenames):
+    existing = {f["key"] for f in call("GET", f"{draft}/files")["entries"]}
+    for name in filenames:
+        if name in existing:
+            call("DELETE", f"{draft}/files/{name}")
+        call("POST", f"{draft}/files", [{"key": name}])
+        call("PUT", f"{draft}/files/{name}/content", (ROOT / name).read_bytes(), "application/octet-stream")
+        call("POST", f"{draft}/files/{name}/commit")
 
 
 def publish(draft, **metadata):
@@ -72,6 +75,6 @@ def publish(draft, **metadata):
 if __name__ == "__main__":
     subprocess.run(["typst", "compile", "--root", ".", "preview/preview.typ", PDF], cwd=ROOT, check=True)
     record_id, draft = open_draft()
-    attach(draft)
+    attach(draft, XML, PDF)
     publish(draft)
     print(f"https://zenodo.org/records/{record_id}")
